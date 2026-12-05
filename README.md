@@ -29,6 +29,10 @@ I'm a second-year B.Tech Computer Science and Engineering (Artificial Intelligen
 | Target-Based SDN | Exploration of programmable networking, automation and system design |
 | Algorithm and assembly exercises | Academic practice in data structures, algorithms and register manipulation |
 
+## Certifications & credentials
+
+- **[Getting Started with Generative AI](https://www.credly.com/badges/40f7903f-719a-48fe-9d7b-cf248af8dc96/public_url)** — IBM SkillsBuild, issued July 14, 2026. Foundational digital credential covering generative AI, large language models, responsible AI and practical applications of IBM Granite models.
+
 ## Areas of interest
 
 - Artificial intelligence and machine learning
